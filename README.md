@@ -1,5 +1,12 @@
 # Login frontend para pruebas
 
+Se registra un usario
+Se logea un usuario 
+
+# Tecnologias
+```
+vue
+```
 ## Project setup
 ```
 npm install
